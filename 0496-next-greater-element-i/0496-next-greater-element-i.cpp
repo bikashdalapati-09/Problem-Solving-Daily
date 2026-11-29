@@ -1,21 +1,33 @@
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
-        unordered_map<int, int> map;
-        for (int i = 0; i < nums2.size(); i++) {
-            map[nums2[i]] = i;
-        }
-        for (int i = 0; i < nums1.size(); i++) {
-            int x = map[nums1[i]];
-            int value = -1;
-            for (int j = x + 1; j < nums2.size(); j++) {
-                if (nums2[j] > nums1[i]) {
-                    value = nums2[j];
-                    break;
-                }
+        int n = nums2.size();
+        unordered_map<int, int> mp;
+        stack<int> st;
+
+        for(int i = n-1;i >= 0;i--){
+            if(st.empty()){
+                st.push(nums2[i]);
+                mp[nums2[i]] = -1;
             }
-            nums1[i] = value;
+            else if(nums2[i] < st.top()){
+                mp[nums2[i]] = st.top();
+                st.push(nums2[i]);
+            }
+            else{
+                while(!st.empty() && st.top() <= nums2[i]){
+                    st.pop();
+                }
+                mp[nums2[i]] = st.empty() ? -1 : st.top();
+                st.push(nums2[i]);
+            }
         }
-        return nums1;
+
+        vector<int> ans;
+        for(auto num : nums1){
+            ans.push_back(mp[num]);
+        }
+
+        return ans;
     }
 };
