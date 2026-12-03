@@ -1,6 +1,6 @@
 class Solution {
 public:
-    bool solve(string& s, string& t, int i, int j) {
+    bool solve(string& s, string& t, int i, int j, vector<vector<int>>& dp) {
         if(i == s.length()){
             return true;
         }
@@ -8,18 +8,20 @@ public:
             return false;
         }
 
-        if(s[i] == t[j]){
-            return solve(s, t, i+1, j+1);
+        if(dp[i][j] != -1){
+            return dp[i][j];
         }
 
-        return solve(s, t, i, j+1);
+        if(s[i] == t[j]){
+            return dp[i][j] = solve(s, t, i+1, j+1, dp);
+        }
+
+        return dp[i][j] = solve(s, t, i, j+1, dp);
     }
 
     bool isSubsequence(string s, string t) {
 
-        if (solve(s, t, 0, 0))
-            return true;
-
-        return false;
+        vector<vector<int>>dp (s.size(), vector<int>(t.size(), -1));
+        return solve(s, t, 0, 0, dp);
     }
 };
