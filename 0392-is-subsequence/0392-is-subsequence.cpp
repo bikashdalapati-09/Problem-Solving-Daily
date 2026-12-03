@@ -1,21 +1,28 @@
 class Solution {
 public:
+    
+    bool isSubs(string& s, string& t, int m, int n)
+    {
+        if(m == 0)
+            return true;
+        if(n == 0)
+            return false;
+        
+
+        if (s[m - 1] == t[n - 1])
+            return isSubs(s, t, m - 1, n - 1);
+ 
+
+        return isSubs(s, t, m, n - 1);
+    }
+    
+    
     bool isSubsequence(string s, string t) {
-        int m = s.size();
-        int n = t.size();
-
-        int i = 0;
-        int j = 0;
-
-        while(i < m && j < n){
-            if(s[i] == t[j]){
-                i++;
-                j++;
-            }
-            else{
-                j++;
-            }
-        }
-        return i == m;
+        
+       if( isSubs(s,t,s.length(),t.length()))
+           return true;
+        
+        return false;
+        
     }
 };
