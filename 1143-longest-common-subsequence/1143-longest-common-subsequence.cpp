@@ -1,34 +1,30 @@
 class Solution {
 public:
-    int n1, n2;
-    int solve(string& text1, string& text2, int i, int j, vector<vector<int>> & dp) {
-        if (i >= n1 || j >= n2) {
+    int m, n;
+    int solve(int i, int j, string& a, string& b, vector<vector<int>>& dp) {
+        if (i == m || j == n) {
             return 0;
         }
 
-        if(dp[i][j] != -1){
+        if (dp[i][j] != -1) {
             return dp[i][j];
         }
 
-        int res = 0;
-        if (text1[i] == text2[j]) {
-            res = 1 + solve(text1, text2, i + 1, j + 1, dp);
+        int ans = 0;
+        if (a[i] == b[j]) {
+            ans = 1 + solve(i + 1, j + 1, a, b, dp);
         } else {
-            res = max(solve(text1, text2, i, j + 1, dp),
-                      solve(text1, text2, i + 1, j, dp));
+            ans = max((solve(i + 1, j, a, b, dp)), (solve(i, j + 1, a, b, dp)));
         }
 
-        return dp[i][j] = res;
+        return dp[i][j] = ans;
     }
     int longestCommonSubsequence(string text1, string text2) {
-        n1 = text1.size();
-        n2 = text2.size();
+        m = text1.size();
+        n = text2.size();
 
-        int idx1 = 0;
-        int idx2 = 0;
+        vector<vector<int>> dp(m+1, vector<int>(n+1, -1));
 
-        vector<vector<int>> dp(n1, vector<int>(n2, -1));
-
-        return solve(text1, text2, idx1, idx2, dp);
+        return solve(0, 0, text1, text2, dp);
     }
 };
