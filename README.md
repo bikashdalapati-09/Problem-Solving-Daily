@@ -580,6 +580,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0979-distribute-coins-in-binary-tree](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1306-jump-game-iii/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
@@ -824,6 +825,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -1177,6 +1179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1345-jump-game-iv/) | Hard |
@@ -1242,6 +1245,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -1392,4 +1396,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1201-ugly-number-iii/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
