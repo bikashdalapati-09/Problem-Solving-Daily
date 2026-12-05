@@ -1,18 +1,20 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st;
+        stack<char> st;
         for (char c : s) {
-            if (!st.empty()) {
-                char t = st.back();
-                int d = abs(t - c);
-                if (d == 1 || d == 25) {
-                    st.pop_back();
-                    continue;
-                }
-            }
-            st.push_back(c);
+            if (!st.empty() &&
+                (abs(st.top() - c) == 1 || abs(st.top() - c) == 25))
+                st.pop();
+            else
+                st.push(c);
         }
-        return st;
+        string ans;
+        while (!st.empty()) {
+            ans += st.top();
+            st.pop();
+        }
+        reverse(ans.begin(), ans.end());
+        return ans;
     }
 };
