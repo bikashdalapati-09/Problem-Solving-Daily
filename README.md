@@ -1127,6 +1127,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0577-employee-bonus/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0596-classes-with-at-least-5-students/) | Easy |
+| [0619-biggest-single-number](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0619-biggest-single-number/) | Easy |
 | [0620-not-boring-movies](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0620-not-boring-movies/) | Easy |
 | [1070-product-sales-analysis-iii](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1075-project-employees-i](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/1075-project-employees-i/) | Easy |
