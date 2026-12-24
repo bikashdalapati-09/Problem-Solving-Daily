@@ -887,6 +887,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0268-missing-number/) | Easy |
 | [0279-perfect-squares](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0279-perfect-squares/) | Medium |
+| [0319-bulb-switcher](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0342-power-of-four/) | Easy |
 | [0398-random-pick-index](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0398-random-pick-index/) | Medium |
@@ -1478,4 +1479,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
