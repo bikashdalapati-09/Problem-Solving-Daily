@@ -10,19 +10,18 @@
  */
 class Solution {
 public:
-    ListNode* usingRecursion(ListNode*prev,ListNode* curr){
-        if(curr == NULL) return prev;
-        ListNode* nextNode = curr -> next;
-            curr -> next = prev;
-            prev = curr;
-            curr = nextNode;
-        return usingRecursion(prev,curr);
-
-    }
     ListNode* reverseList(ListNode* head) {
         ListNode* prev = NULL;
         ListNode* curr = head;
+        ListNode* next = NULL;
 
-        return usingRecursion(prev,curr);
+        while(curr){
+            next = curr -> next;
+            curr -> next = prev;
+
+            prev = curr;
+            curr = next;
+        }
+        return prev;
     }
 };
