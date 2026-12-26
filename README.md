@@ -225,6 +225,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3742-maximum-path-score-in-a-grid](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [3833-count-dominant-indices](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3833-count-dominant-indices/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3861-minimum-capacity-box](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3861-minimum-capacity-box/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -725,6 +726,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3731-find-missing-elements](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3731-find-missing-elements/) | Easy |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -1093,6 +1095,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3731-find-missing-elements](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -1144,6 +1147,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3701-compute-alternating-sum](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3894-traffic-signal-color](https://github.com/bikashdalapati-09/Problem-Solving-Daily/tree/main/3894-traffic-signal-color/) | Easy |
 ## Database
